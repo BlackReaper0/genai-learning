@@ -1,0 +1,34 @@
+[project]
+name = "learnproj"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.14.3",
+    "google-generativeai>=0.8.6",
+    "groq>=0.37.1",
+    "httpx>=0.28.1",
+    "langchain>=1.3.9",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.4.7",
+    "langchain-google-genai>=4.2.5",
+    "langchain-groq>=1.1.3",
+    "langchain-huggingface>=1.2.2",
+    "langchain-mistralai>=1.1.5",
+    "langchain-openai>=1.3.2",
+    "lxml>=6.1.1",
+    "mistralai>=1.12.4",
+    "numpy>=2.4.6",
+    "openai>=2.41.1",
+    "pandas>=3.0.3",
+    "pydantic>=2.13.4",
+    "pypdf>=6.13.2",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+    "sentence-transformers>=2.2.2",
+    "tiktoken>=0.13.0",
+    "unstructured>=0.23.1",
+]
